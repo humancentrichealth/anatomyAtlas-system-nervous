@@ -1,0 +1,10 @@
+{
+  "system": "nervous",
+  "title": "Nervous System (Brain, Ventricular CSF, Spinal Cord, Cranial/Peripheral/Autonomic Nerves)",
+  "memberRepos": [
+    "anatomyAtlas-neuro-brain",
+    "anatomyAtlas-neuro-csf",
+    "anatomyAtlas-neuro-peripheral",
+    "anatomyAtlas-neuro-spinal"
+  ]
+}
